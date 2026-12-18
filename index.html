@@ -18,7 +18,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_679c675633a5d668028c6a32a0590d0a {
+                #map_53b168c536df41f35ff50c632dd2e00a {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -493,20 +493,20 @@
             border-radius: 4px;
             box-shadow: 1px 1px 3px rgba(0,0,0,0.2);
         ">
-            Atualizado em: 17/12/2026 às 23:09
+            Atualizado em: 17/12/2026 às 23:14
         </div>
         
     
-            <div class="folium-map" id="map_679c675633a5d668028c6a32a0590d0a" ></div>
+            <div class="folium-map" id="map_53b168c536df41f35ff50c632dd2e00a" ></div>
         
 </body>
 <script>
     
     
-            var map_679c675633a5d668028c6a32a0590d0a = L.map(
-                "map_679c675633a5d668028c6a32a0590d0a",
+            var map_53b168c536df41f35ff50c632dd2e00a = L.map(
+                "map_53b168c536df41f35ff50c632dd2e00a",
                 {
-                    center: [-22.9075501, -47.2166272],
+                    center: [-22.9075469, -47.2166031],
                     crs: L.CRS.EPSG3857,
                     ...{
   "zoom": 11,
@@ -521,7 +521,7 @@
 
         
     
-            var tile_layer_6a5b9f26b44d7ea66e6b62030a6ff14c = L.tileLayer(
+            var tile_layer_da52025b5666618f18c0b2b5e3943210 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -538,10 +538,10 @@
             );
         
     
-            tile_layer_6a5b9f26b44d7ea66e6b62030a6ff14c.addTo(map_679c675633a5d668028c6a32a0590d0a);
+            tile_layer_da52025b5666618f18c0b2b5e3943210.addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var tile_layer_8fd6fbcf2fe8ffed0c47dec777c84d5a = L.tileLayer(
+            var tile_layer_850afe9e77aa8700846553bb8e4fe2a8 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -558,10 +558,10 @@
             );
         
     
-            tile_layer_8fd6fbcf2fe8ffed0c47dec777c84d5a.addTo(map_679c675633a5d668028c6a32a0590d0a);
+            tile_layer_850afe9e77aa8700846553bb8e4fe2a8.addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var tile_layer_baf37c4d71c37e3f4f393de298dc26ad = L.tileLayer(
+            var tile_layer_c8bf758726f5b70a739ee4bc82ea5f6f = L.tileLayer(
                 "https://comgas-proxy.dgtutoriais-android.workers.dev/{z}/{x}/{y}",
                 {
   "minZoom": 0,
@@ -580,10 +580,10 @@
             );
         
     
-            tile_layer_baf37c4d71c37e3f4f393de298dc26ad.addTo(map_679c675633a5d668028c6a32a0590d0a);
+            tile_layer_c8bf758726f5b70a739ee4bc82ea5f6f.addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var tile_layer_b53913be218c1c7ac7ea1718b64bc4f5 = L.tileLayer(
+            var tile_layer_cd111e514f9a455f5f90f845b98de5d1 = L.tileLayer(
                 "https://mt1.google.com/vt/lyrs=m\u0026x={x}\u0026y={y}\u0026z={z}",
                 {
   "minZoom": 0,
@@ -600,87 +600,39 @@
             );
         
     
-            tile_layer_b53913be218c1c7ac7ea1718b64bc4f5.addTo(map_679c675633a5d668028c6a32a0590d0a);
+            tile_layer_cd111e514f9a455f5f90f845b98de5d1.addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var layer_control_59a3a84a37db264edc07ea69d90750af_layers = {
+            var layer_control_284f76e5f395aa29b83085e3739171f9_layers = {
                 base_layers : {
-                    "Mapa Desenhado" : tile_layer_6a5b9f26b44d7ea66e6b62030a6ff14c,
-                    "Sat\u00e9lite" : tile_layer_8fd6fbcf2fe8ffed0c47dec777c84d5a,
-                    "Mapa GoogleMaps" : tile_layer_b53913be218c1c7ac7ea1718b64bc4f5,
+                    "Mapa Desenhado" : tile_layer_da52025b5666618f18c0b2b5e3943210,
+                    "Sat\u00e9lite" : tile_layer_850afe9e77aa8700846553bb8e4fe2a8,
+                    "Mapa GoogleMaps" : tile_layer_cd111e514f9a455f5f90f845b98de5d1,
                 },
                 overlays :  {
-                    "Rede de G\u00e1s Comg\u00e1s" : tile_layer_baf37c4d71c37e3f4f393de298dc26ad,
+                    "Rede de G\u00e1s Comg\u00e1s" : tile_layer_c8bf758726f5b70a739ee4bc82ea5f6f,
                 },
             };
-            let layer_control_59a3a84a37db264edc07ea69d90750af = L.control.layers(
-                layer_control_59a3a84a37db264edc07ea69d90750af_layers.base_layers,
-                layer_control_59a3a84a37db264edc07ea69d90750af_layers.overlays,
+            let layer_control_284f76e5f395aa29b83085e3739171f9 = L.control.layers(
+                layer_control_284f76e5f395aa29b83085e3739171f9_layers.base_layers,
+                layer_control_284f76e5f395aa29b83085e3739171f9_layers.overlays,
                 {
   "position": "topleft",
   "collapsed": true,
   "autoZIndex": true,
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
 
         
     
-            var marker_1ce6321fef55897f05a1c7489c92b601 = L.marker(
-                [-22.9075501, -47.2166272],
+            var marker_6d34947aaec0db4bbd3babfb396292fd = L.marker(
+                [-22.9075469, -47.2166031],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_b911eb707e318751ed7c7612847cd0e1 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_2d13467fb529c214d8568adc39c674ae = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_2ddfcfeb63000b21d767e79eef8d6388 = $(`<div id="html_2ddfcfeb63000b21d767e79eef8d6388" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Wagner<br>                 <b>Coordenadas:</b> -22.90755, -47.21663                 </div>`)[0];
-                popup_2d13467fb529c214d8568adc39c674ae.setContent(html_2ddfcfeb63000b21d767e79eef8d6388);
-            
-        
-
-        marker_1ce6321fef55897f05a1c7489c92b601.bindPopup(popup_2d13467fb529c214d8568adc39c674ae)
-        ;
-
-        
-    
-    
-            marker_1ce6321fef55897f05a1c7489c92b601.bindTooltip(
-                `<div>
-                     Equipe 04
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_1ce6321fef55897f05a1c7489c92b601.setIcon(icon_b911eb707e318751ed7c7612847cd0e1);
-            
-    
-            var marker_d6a3ff04d7d0ba5fef14693076368560 = L.marker(
-                [-22.843578, -47.6807268],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_626eccf5b44ab6e2f0052f1deff3ce5f = L.AwesomeMarkers.icon(
+            var icon_9a65d0d235c5ba87185f5a093b01a4fc = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -691,1128 +643,24 @@
             );
         
     
-        var popup_65db057d7932af7b462e4536bf4b3f4a = L.popup({
+        var popup_0011c1609f8529da1dcfd25cbda42bb5 = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_acc40c042f8def0f21692b30c94ce00e = $(`<div id="html_acc40c042f8def0f21692b30c94ce00e" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Saltinho E Mombuca Equipe<br>                 <b>Coordenadas:</b> -22.84358, -47.68073                 </div>`)[0];
-                popup_65db057d7932af7b462e4536bf4b3f4a.setContent(html_acc40c042f8def0f21692b30c94ce00e);
+                var html_ab36b9c667582965b0060f31492ed851 = $(`<div id="html_ab36b9c667582965b0060f31492ed851" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Adriano<br>                 <b>Coordenadas:</b> -22.90755, -47.21660                 </div>`)[0];
+                popup_0011c1609f8529da1dcfd25cbda42bb5.setContent(html_ab36b9c667582965b0060f31492ed851);
             
         
 
-        marker_d6a3ff04d7d0ba5fef14693076368560.bindPopup(popup_65db057d7932af7b462e4536bf4b3f4a)
+        marker_6d34947aaec0db4bbd3babfb396292fd.bindPopup(popup_0011c1609f8529da1dcfd25cbda42bb5)
         ;
 
         
     
     
-            marker_d6a3ff04d7d0ba5fef14693076368560.bindTooltip(
-                `<div>
-                     Saltinho E Mombuca Equipe
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_d6a3ff04d7d0ba5fef14693076368560.setIcon(icon_626eccf5b44ab6e2f0052f1deff3ce5f);
-            
-    
-            var marker_2f37111a304d559b4f7f191082282b9d = L.marker(
-                [-22.5755521, -47.7201993],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_3b519398af84e0fde73b9e3c60bf4560 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_453359f4de4853ec157b7679bf931e92 = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_8cc8e52bcada43e90468be7a50710221 = $(`<div id="html_8cc8e52bcada43e90468be7a50710221" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> 06 Equipe<br>                 <b>Coordenadas:</b> -22.57555, -47.72020                 </div>`)[0];
-                popup_453359f4de4853ec157b7679bf931e92.setContent(html_8cc8e52bcada43e90468be7a50710221);
-            
-        
-
-        marker_2f37111a304d559b4f7f191082282b9d.bindPopup(popup_453359f4de4853ec157b7679bf931e92)
-        ;
-
-        
-    
-    
-            marker_2f37111a304d559b4f7f191082282b9d.bindTooltip(
-                `<div>
-                     06 Equipe
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_2f37111a304d559b4f7f191082282b9d.setIcon(icon_3b519398af84e0fde73b9e3c60bf4560);
-            
-    
-            var marker_f7f0d230db0227a006d98fda538b3efd = L.marker(
-                [-22.9076843, -47.2164734],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_02f437eb893ed98bb82c9a08f214b1fe = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_08d5096123b9876f23548eade5516b7b = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_d790c1870f6bf8345a0fc539199295af = $(`<div id="html_d790c1870f6bf8345a0fc539199295af" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Irenaldo<br>                 <b>Coordenadas:</b> -22.90768, -47.21647                 </div>`)[0];
-                popup_08d5096123b9876f23548eade5516b7b.setContent(html_d790c1870f6bf8345a0fc539199295af);
-            
-        
-
-        marker_f7f0d230db0227a006d98fda538b3efd.bindPopup(popup_08d5096123b9876f23548eade5516b7b)
-        ;
-
-        
-    
-    
-            marker_f7f0d230db0227a006d98fda538b3efd.bindTooltip(
-                `<div>
-                     Equipe 10
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_f7f0d230db0227a006d98fda538b3efd.setIcon(icon_02f437eb893ed98bb82c9a08f214b1fe);
-            
-    
-            var marker_d7c054583ec419bbfce3862ec7006246 = L.marker(
-                [-22.9075291, -47.2165707],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_b700f22dc29d1d9158d2bded6bdef563 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_25d930b5ac9e1dc6c56784122400aefe = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_9037b15d03591f654fdb0af5a8508531 = $(`<div id="html_9037b15d03591f654fdb0af5a8508531" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Jozimar<br>                 <b>Coordenadas:</b> -22.90753, -47.21657                 </div>`)[0];
-                popup_25d930b5ac9e1dc6c56784122400aefe.setContent(html_9037b15d03591f654fdb0af5a8508531);
-            
-        
-
-        marker_d7c054583ec419bbfce3862ec7006246.bindPopup(popup_25d930b5ac9e1dc6c56784122400aefe)
-        ;
-
-        
-    
-    
-            marker_d7c054583ec419bbfce3862ec7006246.bindTooltip(
-                `<div>
-                     Equipe 19
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_d7c054583ec419bbfce3862ec7006246.setIcon(icon_b700f22dc29d1d9158d2bded6bdef563);
-            
-    
-            var marker_b60bce701660f5a8e4c8972c0fa6bc52 = L.marker(
-                [-22.8830762, -47.1562526],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_21203e3b7191ccf669f36ad9fe5497fc = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_0c3d358d306e04209a1bb7e3fa68df75 = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_6aac756cc3f2434bc69a0350459a574e = $(`<div id="html_6aac756cc3f2434bc69a0350459a574e" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Cristina Tec segurança<br>                 <b>Coordenadas:</b> -22.88308, -47.15625                 </div>`)[0];
-                popup_0c3d358d306e04209a1bb7e3fa68df75.setContent(html_6aac756cc3f2434bc69a0350459a574e);
-            
-        
-
-        marker_b60bce701660f5a8e4c8972c0fa6bc52.bindPopup(popup_0c3d358d306e04209a1bb7e3fa68df75)
-        ;
-
-        
-    
-    
-            marker_b60bce701660f5a8e4c8972c0fa6bc52.bindTooltip(
-                `<div>
-                     Cristina Tec segurança
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_b60bce701660f5a8e4c8972c0fa6bc52.setIcon(icon_21203e3b7191ccf669f36ad9fe5497fc);
-            
-    
-            var marker_d8963de0a6bc34ca5fb4a23ca65a726e = L.marker(
-                [-22.9075284, -47.2165755],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_6fcefcc41ae9a3b113ef30ccd4a72100 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_b4ceb409abca38e0b1f32620789b1945 = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_556bf1cc56a54abbde36a01bd41343ab = $(`<div id="html_556bf1cc56a54abbde36a01bd41343ab" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Guilherme<br>                 <b>Coordenadas:</b> -22.90753, -47.21658                 </div>`)[0];
-                popup_b4ceb409abca38e0b1f32620789b1945.setContent(html_556bf1cc56a54abbde36a01bd41343ab);
-            
-        
-
-        marker_d8963de0a6bc34ca5fb4a23ca65a726e.bindPopup(popup_b4ceb409abca38e0b1f32620789b1945)
-        ;
-
-        
-    
-    
-            marker_d8963de0a6bc34ca5fb4a23ca65a726e.bindTooltip(
-                `<div>
-                     Equipe 16
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_d8963de0a6bc34ca5fb4a23ca65a726e.setIcon(icon_6fcefcc41ae9a3b113ef30ccd4a72100);
-            
-    
-            var marker_c7eaafb9af22c0ab1b0637e671953725 = L.marker(
-                [-22.5754822, -47.720693],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_dc1e7aa9ae36c2c4ed2241d02324873e = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_8268a1619dfd24bcd94d62c32d18c21d = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_5f90002c25cf83fef0e4904920482fb0 = $(`<div id="html_5f90002c25cf83fef0e4904920482fb0" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> 13 Equipe<br>                 <b>Coordenadas:</b> -22.57548, -47.72069                 </div>`)[0];
-                popup_8268a1619dfd24bcd94d62c32d18c21d.setContent(html_5f90002c25cf83fef0e4904920482fb0);
-            
-        
-
-        marker_c7eaafb9af22c0ab1b0637e671953725.bindPopup(popup_8268a1619dfd24bcd94d62c32d18c21d)
-        ;
-
-        
-    
-    
-            marker_c7eaafb9af22c0ab1b0637e671953725.bindTooltip(
-                `<div>
-                     13 Equipe
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_c7eaafb9af22c0ab1b0637e671953725.setIcon(icon_dc1e7aa9ae36c2c4ed2241d02324873e);
-            
-    
-            var marker_c8c3a7a3a2e8922af6e391428790c166 = L.marker(
-                [-22.9075321, -47.2164871],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_e4db9b8ef70408519cc1dbf1b66fc8ee = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_85e7bc8182d603b082f2a9f7f6ba3243 = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_0eb024d101f9df63d48d06520ce24641 = $(`<div id="html_0eb024d101f9df63d48d06520ce24641" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Renato Tec Qualidade<br>                 <b>Coordenadas:</b> -22.90753, -47.21649                 </div>`)[0];
-                popup_85e7bc8182d603b082f2a9f7f6ba3243.setContent(html_0eb024d101f9df63d48d06520ce24641);
-            
-        
-
-        marker_c8c3a7a3a2e8922af6e391428790c166.bindPopup(popup_85e7bc8182d603b082f2a9f7f6ba3243)
-        ;
-
-        
-    
-    
-            marker_c8c3a7a3a2e8922af6e391428790c166.bindTooltip(
-                `<div>
-                     Renato Tec Qualidade
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_c8c3a7a3a2e8922af6e391428790c166.setIcon(icon_e4db9b8ef70408519cc1dbf1b66fc8ee);
-            
-    
-            var marker_ebd1da77bfed74a77434a9965b963f01 = L.marker(
-                [-22.9075619, -47.2166315],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_74c0d2651d5ca8e6bf5a1a4f35f43c8d = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_d27c280297290a9e62b56654e48f4e6b = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_4e992c68c3ac850e9f5888338aa7bb40 = $(`<div id="html_4e992c68c3ac850e9f5888338aa7bb40" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Financeiro En Edileuza e Val<br>                 <b>Coordenadas:</b> -22.90756, -47.21663                 </div>`)[0];
-                popup_d27c280297290a9e62b56654e48f4e6b.setContent(html_4e992c68c3ac850e9f5888338aa7bb40);
-            
-        
-
-        marker_ebd1da77bfed74a77434a9965b963f01.bindPopup(popup_d27c280297290a9e62b56654e48f4e6b)
-        ;
-
-        
-    
-    
-            marker_ebd1da77bfed74a77434a9965b963f01.bindTooltip(
-                `<div>
-                     Financeiro En Edileuza e Val
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_ebd1da77bfed74a77434a9965b963f01.setIcon(icon_74c0d2651d5ca8e6bf5a1a4f35f43c8d);
-            
-    
-            var marker_62afb27c39b9ccafefc4c9d53b1e8f3c = L.marker(
-                [-22.9462018, -47.1646304],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_135db95811869db22c705cd3b18e8eb5 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_8876bbe84888cbb7b0937b69fb5683a7 = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_82db3ae6e242abf2ba908484e7f42044 = $(`<div id="html_82db3ae6e242abf2ba908484e7f42044" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Wander Tec Em Edificações<br>                 <b>Coordenadas:</b> -22.94620, -47.16463                 </div>`)[0];
-                popup_8876bbe84888cbb7b0937b69fb5683a7.setContent(html_82db3ae6e242abf2ba908484e7f42044);
-            
-        
-
-        marker_62afb27c39b9ccafefc4c9d53b1e8f3c.bindPopup(popup_8876bbe84888cbb7b0937b69fb5683a7)
-        ;
-
-        
-    
-    
-            marker_62afb27c39b9ccafefc4c9d53b1e8f3c.bindTooltip(
-                `<div>
-                     Wander Tec Em Edificações
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_62afb27c39b9ccafefc4c9d53b1e8f3c.setIcon(icon_135db95811869db22c705cd3b18e8eb5);
-            
-    
-            var marker_4ead4425ebefc2e88c32c098380b374f = L.marker(
-                [-22.9075827, -47.2166449],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_f923d60a3eac1d45cd941bdf64023fe5 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_b05fa9e18c0ea1ca456c1817b8d270df = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_f750206365cabf46b1e7b0bdb50af412 = $(`<div id="html_f750206365cabf46b1e7b0bdb50af412" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Laisla Programação EN<br>                 <b>Coordenadas:</b> -22.90758, -47.21664                 </div>`)[0];
-                popup_b05fa9e18c0ea1ca456c1817b8d270df.setContent(html_f750206365cabf46b1e7b0bdb50af412);
-            
-        
-
-        marker_4ead4425ebefc2e88c32c098380b374f.bindPopup(popup_b05fa9e18c0ea1ca456c1817b8d270df)
-        ;
-
-        
-    
-    
-            marker_4ead4425ebefc2e88c32c098380b374f.bindTooltip(
-                `<div>
-                     Laisla Programação EN
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_4ead4425ebefc2e88c32c098380b374f.setIcon(icon_f923d60a3eac1d45cd941bdf64023fe5);
-            
-    
-            var marker_a9cedeed3fa333c9667c37e9698c92d3 = L.marker(
-                [-22.9075331, -47.216577],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_bda2689b50fd287a71cf3d492a8f7d7b = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_d7aeb43bacd78c31950e6e8d5ca71d8e = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_675bc13c2d7a4f340025f8fad52546df = $(`<div id="html_675bc13c2d7a4f340025f8fad52546df" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Ivaldo<br>                 <b>Coordenadas:</b> -22.90753, -47.21658                 </div>`)[0];
-                popup_d7aeb43bacd78c31950e6e8d5ca71d8e.setContent(html_675bc13c2d7a4f340025f8fad52546df);
-            
-        
-
-        marker_a9cedeed3fa333c9667c37e9698c92d3.bindPopup(popup_d7aeb43bacd78c31950e6e8d5ca71d8e)
-        ;
-
-        
-    
-    
-            marker_a9cedeed3fa333c9667c37e9698c92d3.bindTooltip(
-                `<div>
-                     Equipe 15
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_a9cedeed3fa333c9667c37e9698c92d3.setIcon(icon_bda2689b50fd287a71cf3d492a8f7d7b);
-            
-    
-            var marker_4aedf94d801fd7ca48453765a9c2f40a = L.marker(
-                [-22.9075366, -47.2165818],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_4ab247ffc1c580d43a1ee16e243d6ab0 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_39f0822ed3ba9c22f38a1480c61372be = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_a9751e5d1ddfdb7ed545506aaf5f5b88 = $(`<div id="html_a9751e5d1ddfdb7ed545506aaf5f5b88" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Ocione<br>                 <b>Coordenadas:</b> -22.90754, -47.21658                 </div>`)[0];
-                popup_39f0822ed3ba9c22f38a1480c61372be.setContent(html_a9751e5d1ddfdb7ed545506aaf5f5b88);
-            
-        
-
-        marker_4aedf94d801fd7ca48453765a9c2f40a.bindPopup(popup_39f0822ed3ba9c22f38a1480c61372be)
-        ;
-
-        
-    
-    
-            marker_4aedf94d801fd7ca48453765a9c2f40a.bindTooltip(
-                `<div>
-                     Equipe 01
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_4aedf94d801fd7ca48453765a9c2f40a.setIcon(icon_4ab247ffc1c580d43a1ee16e243d6ab0);
-            
-    
-            var marker_6cde3ae1a18b93713a3cd5a65a43f71e = L.marker(
-                [-22.8714096, -47.1760645],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_749eacc6cd2ef44a8d9ac5bf0b7866df = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_aa708c7e0960f232e59013f4f7f36417 = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_2116fc5e7ca1b7dfafd6ac4ae6653aa9 = $(`<div id="html_2116fc5e7ca1b7dfafd6ac4ae6653aa9" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Mateus Apoio<br>                 <b>Coordenadas:</b> -22.87141, -47.17606                 </div>`)[0];
-                popup_aa708c7e0960f232e59013f4f7f36417.setContent(html_2116fc5e7ca1b7dfafd6ac4ae6653aa9);
-            
-        
-
-        marker_6cde3ae1a18b93713a3cd5a65a43f71e.bindPopup(popup_aa708c7e0960f232e59013f4f7f36417)
-        ;
-
-        
-    
-    
-            marker_6cde3ae1a18b93713a3cd5a65a43f71e.bindTooltip(
-                `<div>
-                     Mateus Apoio
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_6cde3ae1a18b93713a3cd5a65a43f71e.setIcon(icon_749eacc6cd2ef44a8d9ac5bf0b7866df);
-            
-    
-            var marker_ec0e5a3621ccdcd4ad9d2e8012df4d56 = L.marker(
-                [-22.9075285, -47.2165589],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_9e9f5fa721e27cc5328477b03be89a78 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_e1617f197f8ac07863b51143cd9a5283 = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_65fc8407d1921b7430333acd4f831620 = $(`<div id="html_65fc8407d1921b7430333acd4f831620" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Equipe 18<br>                 <b>Coordenadas:</b> -22.90753, -47.21656                 </div>`)[0];
-                popup_e1617f197f8ac07863b51143cd9a5283.setContent(html_65fc8407d1921b7430333acd4f831620);
-            
-        
-
-        marker_ec0e5a3621ccdcd4ad9d2e8012df4d56.bindPopup(popup_e1617f197f8ac07863b51143cd9a5283)
-        ;
-
-        
-    
-    
-            marker_ec0e5a3621ccdcd4ad9d2e8012df4d56.bindTooltip(
-                `<div>
-                     Equipe 18
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_ec0e5a3621ccdcd4ad9d2e8012df4d56.setIcon(icon_9e9f5fa721e27cc5328477b03be89a78);
-            
-    
-            var marker_93c48648ba923bf524da015bbb5b6509 = L.marker(
-                [-22.9075313, -47.2165814],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_4d01729bf18a1857a4858c0b60176918 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_b9145716b938642577c5375c5b9d0e53 = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_80b88199f1af294950314ea17c3e57a5 = $(`<div id="html_80b88199f1af294950314ea17c3e57a5" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Fabio<br>                 <b>Coordenadas:</b> -22.90753, -47.21658                 </div>`)[0];
-                popup_b9145716b938642577c5375c5b9d0e53.setContent(html_80b88199f1af294950314ea17c3e57a5);
-            
-        
-
-        marker_93c48648ba923bf524da015bbb5b6509.bindPopup(popup_b9145716b938642577c5375c5b9d0e53)
-        ;
-
-        
-    
-    
-            marker_93c48648ba923bf524da015bbb5b6509.bindTooltip(
-                `<div>
-                     Equipe 11
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_93c48648ba923bf524da015bbb5b6509.setIcon(icon_4d01729bf18a1857a4858c0b60176918);
-            
-    
-            var marker_95951d2d939a981bdf38bdf65094abd9 = L.marker(
-                [-22.9825392, -47.0928011],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_2afb42b06e395fbfe4f1b6a5d36db1ee = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_b72ea2ef580d96266111535d9f1961c4 = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_ba7140d7d90ceee98aedca8d3986afcf = $(`<div id="html_ba7140d7d90ceee98aedca8d3986afcf" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Antonio Encarregado Prolongamento<br>                 <b>Coordenadas:</b> -22.98254, -47.09280                 </div>`)[0];
-                popup_b72ea2ef580d96266111535d9f1961c4.setContent(html_ba7140d7d90ceee98aedca8d3986afcf);
-            
-        
-
-        marker_95951d2d939a981bdf38bdf65094abd9.bindPopup(popup_b72ea2ef580d96266111535d9f1961c4)
-        ;
-
-        
-    
-    
-            marker_95951d2d939a981bdf38bdf65094abd9.bindTooltip(
-                `<div>
-                     Antonio Encarregado Prolongamento
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_95951d2d939a981bdf38bdf65094abd9.setIcon(icon_2afb42b06e395fbfe4f1b6a5d36db1ee);
-            
-    
-            var marker_095b667d039bfe9a4352731b8ad26374 = L.marker(
-                [-22.8749485, -47.2265812],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_6717c9c086f6ccc09f11a0e8579a4d12 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_0b8ed9448592e8515c53b40d03a0c128 = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_d9eba9ee5137ea369c8571e21b977349 = $(`<div id="html_d9eba9ee5137ea369c8571e21b977349" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Equipe 26<br>                 <b>Coordenadas:</b> -22.87495, -47.22658                 </div>`)[0];
-                popup_0b8ed9448592e8515c53b40d03a0c128.setContent(html_d9eba9ee5137ea369c8571e21b977349);
-            
-        
-
-        marker_095b667d039bfe9a4352731b8ad26374.bindPopup(popup_0b8ed9448592e8515c53b40d03a0c128)
-        ;
-
-        
-    
-    
-            marker_095b667d039bfe9a4352731b8ad26374.bindTooltip(
-                `<div>
-                     Equipe 26
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_095b667d039bfe9a4352731b8ad26374.setIcon(icon_6717c9c086f6ccc09f11a0e8579a4d12);
-            
-    
-            var marker_1caa5e5081e3391a1ef8bfd1938b8754 = L.marker(
-                [-22.9429643, -47.0222414],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_39da822eee8d5f28e931da599673b3b9 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_220bafe9fa53a6d99f10a7372403adbd = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_673275605c8a671c751a24a5533aedf2 = $(`<div id="html_673275605c8a671c751a24a5533aedf2" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Carlos tst<br>                 <b>Coordenadas:</b> -22.94296, -47.02224                 </div>`)[0];
-                popup_220bafe9fa53a6d99f10a7372403adbd.setContent(html_673275605c8a671c751a24a5533aedf2);
-            
-        
-
-        marker_1caa5e5081e3391a1ef8bfd1938b8754.bindPopup(popup_220bafe9fa53a6d99f10a7372403adbd)
-        ;
-
-        
-    
-    
-            marker_1caa5e5081e3391a1ef8bfd1938b8754.bindTooltip(
-                `<div>
-                     Carlos tst
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_1caa5e5081e3391a1ef8bfd1938b8754.setIcon(icon_39da822eee8d5f28e931da599673b3b9);
-            
-    
-            var marker_381521e170b03959f7017487cbefd6bf = L.marker(
-                [-22.7331201, -47.1816152],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_f625c545685078c8bac9785e33bfdc44 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_a099c84b4352d49bdbca0b82e845a8d0 = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_955ef451830293498653ed858304968d = $(`<div id="html_955ef451830293498653ed858304968d" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Cassio<br>                 <b>Coordenadas:</b> -22.73312, -47.18162                 </div>`)[0];
-                popup_a099c84b4352d49bdbca0b82e845a8d0.setContent(html_955ef451830293498653ed858304968d);
-            
-        
-
-        marker_381521e170b03959f7017487cbefd6bf.bindPopup(popup_a099c84b4352d49bdbca0b82e845a8d0)
-        ;
-
-        
-    
-    
-            marker_381521e170b03959f7017487cbefd6bf.bindTooltip(
-                `<div>
-                     Equipe 14
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_381521e170b03959f7017487cbefd6bf.setIcon(icon_f625c545685078c8bac9785e33bfdc44);
-            
-    
-            var marker_fa0b10eccf559f64af63f09fa6a5a92c = L.marker(
-                [-22.9389566, -47.0246057],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_3b633d5aec98045bd9232b96cd1e93e0 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_0ce11d81c466dd5a6ddb4b981a1b8ae8 = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_76c5a5103067b770e0d37c0463b2d4bd = $(`<div id="html_76c5a5103067b770e0d37c0463b2d4bd" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Desobstrução Christian<br>                 <b>Coordenadas:</b> -22.93896, -47.02461                 </div>`)[0];
-                popup_0ce11d81c466dd5a6ddb4b981a1b8ae8.setContent(html_76c5a5103067b770e0d37c0463b2d4bd);
-            
-        
-
-        marker_fa0b10eccf559f64af63f09fa6a5a92c.bindPopup(popup_0ce11d81c466dd5a6ddb4b981a1b8ae8)
-        ;
-
-        
-    
-    
-            marker_fa0b10eccf559f64af63f09fa6a5a92c.bindTooltip(
-                `<div>
-                     Desobstrução Christian
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_fa0b10eccf559f64af63f09fa6a5a92c.setIcon(icon_3b633d5aec98045bd9232b96cd1e93e0);
-            
-    
-            var marker_48036f3fd8c08434fa6f0e0475b04086 = L.marker(
-                [-22.9075508, -47.2165982],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_ae13b2d585cf4e415671c104f7aca69c = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_0a8ef2d38836325471cf2df709e3b383 = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_e8bb6dba9fa23528bec1955a815d5759 = $(`<div id="html_e8bb6dba9fa23528bec1955a815d5759" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Natan<br>                 <b>Coordenadas:</b> -22.90755, -47.21660                 </div>`)[0];
-                popup_0a8ef2d38836325471cf2df709e3b383.setContent(html_e8bb6dba9fa23528bec1955a815d5759);
-            
-        
-
-        marker_48036f3fd8c08434fa6f0e0475b04086.bindPopup(popup_0a8ef2d38836325471cf2df709e3b383)
-        ;
-
-        
-    
-    
-            marker_48036f3fd8c08434fa6f0e0475b04086.bindTooltip(
-                `<div>
-                     Equipe 08
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_48036f3fd8c08434fa6f0e0475b04086.setIcon(icon_ae13b2d585cf4e415671c104f7aca69c);
-            
-    
-            var marker_4de2117abb15226fcb0654a58eafae84 = L.marker(
-                [-22.9075512, -47.2165976],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_a9104313c1ad4bdb0187054b361a1cdc = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_ccbbff0d3bf6a5a3aee47d9e85fb13fa = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_1748c4d7540e7a9063e08da3af1d26f8 = $(`<div id="html_1748c4d7540e7a9063e08da3af1d26f8" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Filipe Cavalcanti<br>                 <b>Coordenadas:</b> -22.90755, -47.21660                 </div>`)[0];
-                popup_ccbbff0d3bf6a5a3aee47d9e85fb13fa.setContent(html_1748c4d7540e7a9063e08da3af1d26f8);
-            
-        
-
-        marker_4de2117abb15226fcb0654a58eafae84.bindPopup(popup_ccbbff0d3bf6a5a3aee47d9e85fb13fa)
-        ;
-
-        
-    
-    
-            marker_4de2117abb15226fcb0654a58eafae84.bindTooltip(
-                `<div>
-                     Filipe Cavalcanti
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_4de2117abb15226fcb0654a58eafae84.setIcon(icon_a9104313c1ad4bdb0187054b361a1cdc);
-            
-    
-            var marker_5ed53dcc5738745c945cd9f950ec6a13 = L.marker(
-                [-22.9075471, -47.2166083],
-                {
-}
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
-        
-    
-            var icon_ed6a8d7e35ae14ed2b7dd199d2f9ff72 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "darkgreen",
-  "iconColor": "white",
-  "icon": "truck",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_3f00d7e6db0c14adbdea58b5de299eec = L.popup({
-  "maxWidth": 250,
-});
-
-        
-            
-                var html_30d111fcd4f244ccbe08ab7985c99a5d = $(`<div id="html_30d111fcd4f244ccbe08ab7985c99a5d" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Adriano<br>                 <b>Coordenadas:</b> -22.90755, -47.21661                 </div>`)[0];
-                popup_3f00d7e6db0c14adbdea58b5de299eec.setContent(html_30d111fcd4f244ccbe08ab7985c99a5d);
-            
-        
-
-        marker_5ed53dcc5738745c945cd9f950ec6a13.bindPopup(popup_3f00d7e6db0c14adbdea58b5de299eec)
-        ;
-
-        
-    
-    
-            marker_5ed53dcc5738745c945cd9f950ec6a13.bindTooltip(
+            marker_6d34947aaec0db4bbd3babfb396292fd.bindTooltip(
                 `<div>
                      Equipe 05
                  </div>`,
@@ -1822,17 +670,17 @@
             );
         
     
-                marker_5ed53dcc5738745c945cd9f950ec6a13.setIcon(icon_ed6a8d7e35ae14ed2b7dd199d2f9ff72);
+                marker_6d34947aaec0db4bbd3babfb396292fd.setIcon(icon_9a65d0d235c5ba87185f5a093b01a4fc);
             
     
-            var marker_57142766c46d3409a5dddc14c04dbe7e = L.marker(
-                [-22.8936217, -47.242613],
+            var marker_10089234787c42becb4429d5bc548608 = L.marker(
+                [-22.8935893, -47.2426411],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_5f4be1a2bfd5027b3a3a558c7a415864 = L.AwesomeMarkers.icon(
+            var icon_569b33b89604cf52cf7f998ab0a8b468 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -1843,24 +691,24 @@
             );
         
     
-        var popup_35aced4710d9bdd15c8c751ee48e3195 = L.popup({
+        var popup_95e042bfbecc0bb0e76e7e4137a88104 = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_3e6a060bd5973737a66423f67a44d528 = $(`<div id="html_3e6a060bd5973737a66423f67a44d528" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Thiago Conservação E preservação<br>                 <b>Coordenadas:</b> -22.89362, -47.24261                 </div>`)[0];
-                popup_35aced4710d9bdd15c8c751ee48e3195.setContent(html_3e6a060bd5973737a66423f67a44d528);
+                var html_b405dbcf2064e745117bc493794a6344 = $(`<div id="html_b405dbcf2064e745117bc493794a6344" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Thiago Conservação E preservação<br>                 <b>Coordenadas:</b> -22.89359, -47.24264                 </div>`)[0];
+                popup_95e042bfbecc0bb0e76e7e4137a88104.setContent(html_b405dbcf2064e745117bc493794a6344);
             
         
 
-        marker_57142766c46d3409a5dddc14c04dbe7e.bindPopup(popup_35aced4710d9bdd15c8c751ee48e3195)
+        marker_10089234787c42becb4429d5bc548608.bindPopup(popup_95e042bfbecc0bb0e76e7e4137a88104)
         ;
 
         
     
     
-            marker_57142766c46d3409a5dddc14c04dbe7e.bindTooltip(
+            marker_10089234787c42becb4429d5bc548608.bindTooltip(
                 `<div>
                      Thiago Conservação E preservação
                  </div>`,
@@ -1870,17 +718,17 @@
             );
         
     
-                marker_57142766c46d3409a5dddc14c04dbe7e.setIcon(icon_5f4be1a2bfd5027b3a3a558c7a415864);
+                marker_10089234787c42becb4429d5bc548608.setIcon(icon_569b33b89604cf52cf7f998ab0a8b468);
             
     
-            var marker_7c0a448cb985e16b1a4f3884574ea0c5 = L.marker(
-                [-22.8830528, -47.1509001],
+            var marker_4e826e268aa23b9d39010ef6ed73a100 = L.marker(
+                [-22.9075501, -47.2166272],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_43fd218a0c15d3783ba1ed4e9ea3040c = L.AwesomeMarkers.icon(
+            var icon_041e8e8035d8aaaadefe2a5826ffcf2f = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -1891,24 +739,1176 @@
             );
         
     
-        var popup_0d6c6fd0dd5386dd1340fcbbf4807cfb = L.popup({
+        var popup_7432c7e22abecf1b5819d1766b35fbb8 = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_00b8bbbdb3f81bb5dd5b340ebdb89d9e = $(`<div id="html_00b8bbbdb3f81bb5dd5b340ebdb89d9e" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Cavalete 02 Jo<br>                 <b>Coordenadas:</b> -22.88305, -47.15090                 </div>`)[0];
-                popup_0d6c6fd0dd5386dd1340fcbbf4807cfb.setContent(html_00b8bbbdb3f81bb5dd5b340ebdb89d9e);
+                var html_ccb5b14e36b67eeccddb25f7f4a24c87 = $(`<div id="html_ccb5b14e36b67eeccddb25f7f4a24c87" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Wagner<br>                 <b>Coordenadas:</b> -22.90755, -47.21663                 </div>`)[0];
+                popup_7432c7e22abecf1b5819d1766b35fbb8.setContent(html_ccb5b14e36b67eeccddb25f7f4a24c87);
             
         
 
-        marker_7c0a448cb985e16b1a4f3884574ea0c5.bindPopup(popup_0d6c6fd0dd5386dd1340fcbbf4807cfb)
+        marker_4e826e268aa23b9d39010ef6ed73a100.bindPopup(popup_7432c7e22abecf1b5819d1766b35fbb8)
         ;
 
         
     
     
-            marker_7c0a448cb985e16b1a4f3884574ea0c5.bindTooltip(
+            marker_4e826e268aa23b9d39010ef6ed73a100.bindTooltip(
+                `<div>
+                     Equipe 04
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4e826e268aa23b9d39010ef6ed73a100.setIcon(icon_041e8e8035d8aaaadefe2a5826ffcf2f);
+            
+    
+            var marker_3c3ffe26fdcce24f45839f7452df9ffd = L.marker(
+                [-22.843578, -47.6807268],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_feef892e5dc95834b38ddd5406a041ea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_18f37595720de5f6838d2fdcc9feaa26 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1d1ab2ee4acd2b941afabde28c7745ff = $(`<div id="html_1d1ab2ee4acd2b941afabde28c7745ff" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Saltinho E Mombuca Equipe<br>                 <b>Coordenadas:</b> -22.84358, -47.68073                 </div>`)[0];
+                popup_18f37595720de5f6838d2fdcc9feaa26.setContent(html_1d1ab2ee4acd2b941afabde28c7745ff);
+            
+        
+
+        marker_3c3ffe26fdcce24f45839f7452df9ffd.bindPopup(popup_18f37595720de5f6838d2fdcc9feaa26)
+        ;
+
+        
+    
+    
+            marker_3c3ffe26fdcce24f45839f7452df9ffd.bindTooltip(
+                `<div>
+                     Saltinho E Mombuca Equipe
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3c3ffe26fdcce24f45839f7452df9ffd.setIcon(icon_feef892e5dc95834b38ddd5406a041ea);
+            
+    
+            var marker_43f24d2039730557b92ce0b6245dccaf = L.marker(
+                [-22.5755521, -47.7201993],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_4fd3e6ffd246690a4a3bf27aa4cdc3d0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4ef5fa4089d253b3ad675caf14a4c2a3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c97ee2dbc976b6a45a50cfc2366cbcf6 = $(`<div id="html_c97ee2dbc976b6a45a50cfc2366cbcf6" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> 06 Equipe<br>                 <b>Coordenadas:</b> -22.57555, -47.72020                 </div>`)[0];
+                popup_4ef5fa4089d253b3ad675caf14a4c2a3.setContent(html_c97ee2dbc976b6a45a50cfc2366cbcf6);
+            
+        
+
+        marker_43f24d2039730557b92ce0b6245dccaf.bindPopup(popup_4ef5fa4089d253b3ad675caf14a4c2a3)
+        ;
+
+        
+    
+    
+            marker_43f24d2039730557b92ce0b6245dccaf.bindTooltip(
+                `<div>
+                     06 Equipe
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_43f24d2039730557b92ce0b6245dccaf.setIcon(icon_4fd3e6ffd246690a4a3bf27aa4cdc3d0);
+            
+    
+            var marker_c524218bd2e8064fbda6190d58cf5785 = L.marker(
+                [-22.9076843, -47.2164734],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_03d1e16b359d265627bad941242309fe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e3afce764cbe61e7361ec9ea24a312a5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ffcf76b24da45f32481d8723bb203b7a = $(`<div id="html_ffcf76b24da45f32481d8723bb203b7a" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Irenaldo<br>                 <b>Coordenadas:</b> -22.90768, -47.21647                 </div>`)[0];
+                popup_e3afce764cbe61e7361ec9ea24a312a5.setContent(html_ffcf76b24da45f32481d8723bb203b7a);
+            
+        
+
+        marker_c524218bd2e8064fbda6190d58cf5785.bindPopup(popup_e3afce764cbe61e7361ec9ea24a312a5)
+        ;
+
+        
+    
+    
+            marker_c524218bd2e8064fbda6190d58cf5785.bindTooltip(
+                `<div>
+                     Equipe 10
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c524218bd2e8064fbda6190d58cf5785.setIcon(icon_03d1e16b359d265627bad941242309fe);
+            
+    
+            var marker_ea399bdb7691e58c177423ae0112a5eb = L.marker(
+                [-22.9075291, -47.2165707],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_5a07247e25724a0eeb06a492be8bf4a1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6869ef3593a079f11f3da29de14066e0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0e86938731943fe31e428b3b2a7f2160 = $(`<div id="html_0e86938731943fe31e428b3b2a7f2160" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Jozimar<br>                 <b>Coordenadas:</b> -22.90753, -47.21657                 </div>`)[0];
+                popup_6869ef3593a079f11f3da29de14066e0.setContent(html_0e86938731943fe31e428b3b2a7f2160);
+            
+        
+
+        marker_ea399bdb7691e58c177423ae0112a5eb.bindPopup(popup_6869ef3593a079f11f3da29de14066e0)
+        ;
+
+        
+    
+    
+            marker_ea399bdb7691e58c177423ae0112a5eb.bindTooltip(
+                `<div>
+                     Equipe 19
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ea399bdb7691e58c177423ae0112a5eb.setIcon(icon_5a07247e25724a0eeb06a492be8bf4a1);
+            
+    
+            var marker_ad4dd0a7610ef4c11679f46c2052c2a3 = L.marker(
+                [-22.8830762, -47.1562526],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_e32e44a5fdaa866e0aa2ef4b46e0c5e8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1a7cce4b35b7399a6b6eb06fd121b27f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_37388ff03d2127c76dcaedeb80e7eff9 = $(`<div id="html_37388ff03d2127c76dcaedeb80e7eff9" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Cristina Tec segurança<br>                 <b>Coordenadas:</b> -22.88308, -47.15625                 </div>`)[0];
+                popup_1a7cce4b35b7399a6b6eb06fd121b27f.setContent(html_37388ff03d2127c76dcaedeb80e7eff9);
+            
+        
+
+        marker_ad4dd0a7610ef4c11679f46c2052c2a3.bindPopup(popup_1a7cce4b35b7399a6b6eb06fd121b27f)
+        ;
+
+        
+    
+    
+            marker_ad4dd0a7610ef4c11679f46c2052c2a3.bindTooltip(
+                `<div>
+                     Cristina Tec segurança
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ad4dd0a7610ef4c11679f46c2052c2a3.setIcon(icon_e32e44a5fdaa866e0aa2ef4b46e0c5e8);
+            
+    
+            var marker_63d87f1ab6e08b78d63e02b47642b732 = L.marker(
+                [-22.9075284, -47.2165755],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_0f50088f416753d600c71c9109ba6e62 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e55b5d9d8367d6422f19a9de3a570c99 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_23cc8f19c10a04cc0a467342fc9710f9 = $(`<div id="html_23cc8f19c10a04cc0a467342fc9710f9" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Guilherme<br>                 <b>Coordenadas:</b> -22.90753, -47.21658                 </div>`)[0];
+                popup_e55b5d9d8367d6422f19a9de3a570c99.setContent(html_23cc8f19c10a04cc0a467342fc9710f9);
+            
+        
+
+        marker_63d87f1ab6e08b78d63e02b47642b732.bindPopup(popup_e55b5d9d8367d6422f19a9de3a570c99)
+        ;
+
+        
+    
+    
+            marker_63d87f1ab6e08b78d63e02b47642b732.bindTooltip(
+                `<div>
+                     Equipe 16
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_63d87f1ab6e08b78d63e02b47642b732.setIcon(icon_0f50088f416753d600c71c9109ba6e62);
+            
+    
+            var marker_cda556193adf077e147445f0542a6ceb = L.marker(
+                [-22.5754822, -47.720693],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_f0792858ded3c012a1e9ee0adfa015ab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1e0ff59c0cd6afde3c4625bcd66c4d3f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bd2be87805eb7ed3394040fb73f95c5e = $(`<div id="html_bd2be87805eb7ed3394040fb73f95c5e" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> 13 Equipe<br>                 <b>Coordenadas:</b> -22.57548, -47.72069                 </div>`)[0];
+                popup_1e0ff59c0cd6afde3c4625bcd66c4d3f.setContent(html_bd2be87805eb7ed3394040fb73f95c5e);
+            
+        
+
+        marker_cda556193adf077e147445f0542a6ceb.bindPopup(popup_1e0ff59c0cd6afde3c4625bcd66c4d3f)
+        ;
+
+        
+    
+    
+            marker_cda556193adf077e147445f0542a6ceb.bindTooltip(
+                `<div>
+                     13 Equipe
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cda556193adf077e147445f0542a6ceb.setIcon(icon_f0792858ded3c012a1e9ee0adfa015ab);
+            
+    
+            var marker_5b73fecbe85a52c96cb35f8946620bf7 = L.marker(
+                [-22.9075321, -47.2164871],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_e31c4160a72784ae39e94a9a7436265c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c5552148c8eb7e614f5ca3af1013ed2e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e07395346f1ac4da809de8b0dbfe322b = $(`<div id="html_e07395346f1ac4da809de8b0dbfe322b" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Renato Tec Qualidade<br>                 <b>Coordenadas:</b> -22.90753, -47.21649                 </div>`)[0];
+                popup_c5552148c8eb7e614f5ca3af1013ed2e.setContent(html_e07395346f1ac4da809de8b0dbfe322b);
+            
+        
+
+        marker_5b73fecbe85a52c96cb35f8946620bf7.bindPopup(popup_c5552148c8eb7e614f5ca3af1013ed2e)
+        ;
+
+        
+    
+    
+            marker_5b73fecbe85a52c96cb35f8946620bf7.bindTooltip(
+                `<div>
+                     Renato Tec Qualidade
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5b73fecbe85a52c96cb35f8946620bf7.setIcon(icon_e31c4160a72784ae39e94a9a7436265c);
+            
+    
+            var marker_137bd6830265eba652d0cef29c19850d = L.marker(
+                [-22.9075619, -47.2166315],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_3260bafe2a50e51409bc06e81b975b84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb4dd899a2842cb5d532659a92738104 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c4b2a4940d0350e875ca95b754913581 = $(`<div id="html_c4b2a4940d0350e875ca95b754913581" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Financeiro En Edileuza e Val<br>                 <b>Coordenadas:</b> -22.90756, -47.21663                 </div>`)[0];
+                popup_fb4dd899a2842cb5d532659a92738104.setContent(html_c4b2a4940d0350e875ca95b754913581);
+            
+        
+
+        marker_137bd6830265eba652d0cef29c19850d.bindPopup(popup_fb4dd899a2842cb5d532659a92738104)
+        ;
+
+        
+    
+    
+            marker_137bd6830265eba652d0cef29c19850d.bindTooltip(
+                `<div>
+                     Financeiro En Edileuza e Val
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_137bd6830265eba652d0cef29c19850d.setIcon(icon_3260bafe2a50e51409bc06e81b975b84);
+            
+    
+            var marker_58e67d7601347fab79ac58b9179493d4 = L.marker(
+                [-22.9462018, -47.1646304],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_831ba907dbe5b86f555a39161ca059ff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a4af6ed430053b94996606410aab05d4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4faf05a33c4a23021b96522a2ac2acee = $(`<div id="html_4faf05a33c4a23021b96522a2ac2acee" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Wander Tec Em Edificações<br>                 <b>Coordenadas:</b> -22.94620, -47.16463                 </div>`)[0];
+                popup_a4af6ed430053b94996606410aab05d4.setContent(html_4faf05a33c4a23021b96522a2ac2acee);
+            
+        
+
+        marker_58e67d7601347fab79ac58b9179493d4.bindPopup(popup_a4af6ed430053b94996606410aab05d4)
+        ;
+
+        
+    
+    
+            marker_58e67d7601347fab79ac58b9179493d4.bindTooltip(
+                `<div>
+                     Wander Tec Em Edificações
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_58e67d7601347fab79ac58b9179493d4.setIcon(icon_831ba907dbe5b86f555a39161ca059ff);
+            
+    
+            var marker_6bdea6a35dfc3e1b9e5bf73b6271be20 = L.marker(
+                [-22.9075827, -47.2166449],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_931237cbbc9e78424eace2fe23e82a04 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_398e67d1577dbc8363690cc7d277e5e7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_37f3ae3a491936c25dc837185dd7ceeb = $(`<div id="html_37f3ae3a491936c25dc837185dd7ceeb" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Laisla Programação EN<br>                 <b>Coordenadas:</b> -22.90758, -47.21664                 </div>`)[0];
+                popup_398e67d1577dbc8363690cc7d277e5e7.setContent(html_37f3ae3a491936c25dc837185dd7ceeb);
+            
+        
+
+        marker_6bdea6a35dfc3e1b9e5bf73b6271be20.bindPopup(popup_398e67d1577dbc8363690cc7d277e5e7)
+        ;
+
+        
+    
+    
+            marker_6bdea6a35dfc3e1b9e5bf73b6271be20.bindTooltip(
+                `<div>
+                     Laisla Programação EN
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6bdea6a35dfc3e1b9e5bf73b6271be20.setIcon(icon_931237cbbc9e78424eace2fe23e82a04);
+            
+    
+            var marker_2b50e35b9fc9a94ba91af9d713f85278 = L.marker(
+                [-22.9075331, -47.216577],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_bd33288abb9e360ca2268d4334e88f55 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_747a1bbe8b878adc845953d44262699d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cc7d5920bea64b706235562db014ef14 = $(`<div id="html_cc7d5920bea64b706235562db014ef14" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Ivaldo<br>                 <b>Coordenadas:</b> -22.90753, -47.21658                 </div>`)[0];
+                popup_747a1bbe8b878adc845953d44262699d.setContent(html_cc7d5920bea64b706235562db014ef14);
+            
+        
+
+        marker_2b50e35b9fc9a94ba91af9d713f85278.bindPopup(popup_747a1bbe8b878adc845953d44262699d)
+        ;
+
+        
+    
+    
+            marker_2b50e35b9fc9a94ba91af9d713f85278.bindTooltip(
+                `<div>
+                     Equipe 15
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2b50e35b9fc9a94ba91af9d713f85278.setIcon(icon_bd33288abb9e360ca2268d4334e88f55);
+            
+    
+            var marker_260cbdb9dc4cf4a95dd3ca961cf319fc = L.marker(
+                [-22.9075366, -47.2165818],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_4830a918b677634e00c939a54831c760 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b45e075606be58b0b1e00ef1934f8e62 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c1a0f7b8d6ed6c23a41fda6fde66fab0 = $(`<div id="html_c1a0f7b8d6ed6c23a41fda6fde66fab0" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Ocione<br>                 <b>Coordenadas:</b> -22.90754, -47.21658                 </div>`)[0];
+                popup_b45e075606be58b0b1e00ef1934f8e62.setContent(html_c1a0f7b8d6ed6c23a41fda6fde66fab0);
+            
+        
+
+        marker_260cbdb9dc4cf4a95dd3ca961cf319fc.bindPopup(popup_b45e075606be58b0b1e00ef1934f8e62)
+        ;
+
+        
+    
+    
+            marker_260cbdb9dc4cf4a95dd3ca961cf319fc.bindTooltip(
+                `<div>
+                     Equipe 01
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_260cbdb9dc4cf4a95dd3ca961cf319fc.setIcon(icon_4830a918b677634e00c939a54831c760);
+            
+    
+            var marker_faf3b9585aa5a2bc90e27be73e1811ec = L.marker(
+                [-22.8714096, -47.1760645],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_3b6688b794855a1f1fac53032af1d24a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c0e9e4c2e642d9e71f7ccc0a7843d9a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c57e43bc1e59260b97dd712b892bc558 = $(`<div id="html_c57e43bc1e59260b97dd712b892bc558" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Mateus Apoio<br>                 <b>Coordenadas:</b> -22.87141, -47.17606                 </div>`)[0];
+                popup_4c0e9e4c2e642d9e71f7ccc0a7843d9a.setContent(html_c57e43bc1e59260b97dd712b892bc558);
+            
+        
+
+        marker_faf3b9585aa5a2bc90e27be73e1811ec.bindPopup(popup_4c0e9e4c2e642d9e71f7ccc0a7843d9a)
+        ;
+
+        
+    
+    
+            marker_faf3b9585aa5a2bc90e27be73e1811ec.bindTooltip(
+                `<div>
+                     Mateus Apoio
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_faf3b9585aa5a2bc90e27be73e1811ec.setIcon(icon_3b6688b794855a1f1fac53032af1d24a);
+            
+    
+            var marker_ee28ce94edef38dfb51e53933c5fd4e4 = L.marker(
+                [-22.9075285, -47.2165589],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_9a847cc389411db5a570aff932293791 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_79db497332dec777ce4546c7ab8715fc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_456678245188c78423fb20a1e7c8f391 = $(`<div id="html_456678245188c78423fb20a1e7c8f391" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Equipe 18<br>                 <b>Coordenadas:</b> -22.90753, -47.21656                 </div>`)[0];
+                popup_79db497332dec777ce4546c7ab8715fc.setContent(html_456678245188c78423fb20a1e7c8f391);
+            
+        
+
+        marker_ee28ce94edef38dfb51e53933c5fd4e4.bindPopup(popup_79db497332dec777ce4546c7ab8715fc)
+        ;
+
+        
+    
+    
+            marker_ee28ce94edef38dfb51e53933c5fd4e4.bindTooltip(
+                `<div>
+                     Equipe 18
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ee28ce94edef38dfb51e53933c5fd4e4.setIcon(icon_9a847cc389411db5a570aff932293791);
+            
+    
+            var marker_d10de664d9f083aa9b503a808d99b836 = L.marker(
+                [-22.9075313, -47.2165814],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_9fa2d8ce33c86fe5d29c30f73e2549b3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_672e2356c13c39d6fe0b0403e68790d7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c749af9e0834f54a43fbaf6d4c2bebbe = $(`<div id="html_c749af9e0834f54a43fbaf6d4c2bebbe" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Fabio<br>                 <b>Coordenadas:</b> -22.90753, -47.21658                 </div>`)[0];
+                popup_672e2356c13c39d6fe0b0403e68790d7.setContent(html_c749af9e0834f54a43fbaf6d4c2bebbe);
+            
+        
+
+        marker_d10de664d9f083aa9b503a808d99b836.bindPopup(popup_672e2356c13c39d6fe0b0403e68790d7)
+        ;
+
+        
+    
+    
+            marker_d10de664d9f083aa9b503a808d99b836.bindTooltip(
+                `<div>
+                     Equipe 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d10de664d9f083aa9b503a808d99b836.setIcon(icon_9fa2d8ce33c86fe5d29c30f73e2549b3);
+            
+    
+            var marker_6c7f01961ce5c39607326893e04990fc = L.marker(
+                [-22.9825392, -47.0928011],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_fc3577ad289191eca599cb59cd56f217 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fc9cd95111fea9c2f79fcdc41633dd75 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_938ecf62f1d66bfcd9e33068e8d05fde = $(`<div id="html_938ecf62f1d66bfcd9e33068e8d05fde" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Antonio Encarregado Prolongamento<br>                 <b>Coordenadas:</b> -22.98254, -47.09280                 </div>`)[0];
+                popup_fc9cd95111fea9c2f79fcdc41633dd75.setContent(html_938ecf62f1d66bfcd9e33068e8d05fde);
+            
+        
+
+        marker_6c7f01961ce5c39607326893e04990fc.bindPopup(popup_fc9cd95111fea9c2f79fcdc41633dd75)
+        ;
+
+        
+    
+    
+            marker_6c7f01961ce5c39607326893e04990fc.bindTooltip(
+                `<div>
+                     Antonio Encarregado Prolongamento
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6c7f01961ce5c39607326893e04990fc.setIcon(icon_fc3577ad289191eca599cb59cd56f217);
+            
+    
+            var marker_07c69ecc1d145a4e764eee68e563f4ed = L.marker(
+                [-22.8749485, -47.2265812],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_e78a3040fe4d5b3701d3a832549049cf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_558d8c93e1fb28159a83c7f7a7918912 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_51091c3fadea48fae6b06663aaea3fb3 = $(`<div id="html_51091c3fadea48fae6b06663aaea3fb3" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Equipe 26<br>                 <b>Coordenadas:</b> -22.87495, -47.22658                 </div>`)[0];
+                popup_558d8c93e1fb28159a83c7f7a7918912.setContent(html_51091c3fadea48fae6b06663aaea3fb3);
+            
+        
+
+        marker_07c69ecc1d145a4e764eee68e563f4ed.bindPopup(popup_558d8c93e1fb28159a83c7f7a7918912)
+        ;
+
+        
+    
+    
+            marker_07c69ecc1d145a4e764eee68e563f4ed.bindTooltip(
+                `<div>
+                     Equipe 26
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_07c69ecc1d145a4e764eee68e563f4ed.setIcon(icon_e78a3040fe4d5b3701d3a832549049cf);
+            
+    
+            var marker_0e8db014f113c5b4144faa4d23d1cce0 = L.marker(
+                [-22.9429643, -47.0222414],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_134cb6145f7b920a69770c86a57d3727 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e24146795705afcde0bc513be3daddee = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b1e681b375da6e827407e54daf4a3778 = $(`<div id="html_b1e681b375da6e827407e54daf4a3778" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Carlos tst<br>                 <b>Coordenadas:</b> -22.94296, -47.02224                 </div>`)[0];
+                popup_e24146795705afcde0bc513be3daddee.setContent(html_b1e681b375da6e827407e54daf4a3778);
+            
+        
+
+        marker_0e8db014f113c5b4144faa4d23d1cce0.bindPopup(popup_e24146795705afcde0bc513be3daddee)
+        ;
+
+        
+    
+    
+            marker_0e8db014f113c5b4144faa4d23d1cce0.bindTooltip(
+                `<div>
+                     Carlos tst
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0e8db014f113c5b4144faa4d23d1cce0.setIcon(icon_134cb6145f7b920a69770c86a57d3727);
+            
+    
+            var marker_483b52fb631397b0795b775d9b3d2fc5 = L.marker(
+                [-22.7331201, -47.1816152],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_9cd125fad0b4162ea4e103a00e029a56 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9ed19e759756332a01735330b8f094c6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_29c4de1b1fa8c8c0774fbcb767a67d08 = $(`<div id="html_29c4de1b1fa8c8c0774fbcb767a67d08" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Cassio<br>                 <b>Coordenadas:</b> -22.73312, -47.18162                 </div>`)[0];
+                popup_9ed19e759756332a01735330b8f094c6.setContent(html_29c4de1b1fa8c8c0774fbcb767a67d08);
+            
+        
+
+        marker_483b52fb631397b0795b775d9b3d2fc5.bindPopup(popup_9ed19e759756332a01735330b8f094c6)
+        ;
+
+        
+    
+    
+            marker_483b52fb631397b0795b775d9b3d2fc5.bindTooltip(
+                `<div>
+                     Equipe 14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_483b52fb631397b0795b775d9b3d2fc5.setIcon(icon_9cd125fad0b4162ea4e103a00e029a56);
+            
+    
+            var marker_cc21de3d83b16537ff0f23089fa883ff = L.marker(
+                [-22.9389566, -47.0246057],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_cb333b1914ae7ff2688c5a63c2606519 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_83ebfdf4bb0a5ea3250329c4825e6d1a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_481fbce55a3bb17e190b2b94729fd410 = $(`<div id="html_481fbce55a3bb17e190b2b94729fd410" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Desobstrução Christian<br>                 <b>Coordenadas:</b> -22.93896, -47.02461                 </div>`)[0];
+                popup_83ebfdf4bb0a5ea3250329c4825e6d1a.setContent(html_481fbce55a3bb17e190b2b94729fd410);
+            
+        
+
+        marker_cc21de3d83b16537ff0f23089fa883ff.bindPopup(popup_83ebfdf4bb0a5ea3250329c4825e6d1a)
+        ;
+
+        
+    
+    
+            marker_cc21de3d83b16537ff0f23089fa883ff.bindTooltip(
+                `<div>
+                     Desobstrução Christian
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cc21de3d83b16537ff0f23089fa883ff.setIcon(icon_cb333b1914ae7ff2688c5a63c2606519);
+            
+    
+            var marker_b3c63b5ad6d98d7abfbfe105ec5f7e20 = L.marker(
+                [-22.9075508, -47.2165982],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_087803a2c4f746a685eec00d9e7e9bfc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1449c34876bd3ac917ce16310509eaad = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a00666b8ce1ef63df121a869fedede60 = $(`<div id="html_a00666b8ce1ef63df121a869fedede60" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Natan<br>                 <b>Coordenadas:</b> -22.90755, -47.21660                 </div>`)[0];
+                popup_1449c34876bd3ac917ce16310509eaad.setContent(html_a00666b8ce1ef63df121a869fedede60);
+            
+        
+
+        marker_b3c63b5ad6d98d7abfbfe105ec5f7e20.bindPopup(popup_1449c34876bd3ac917ce16310509eaad)
+        ;
+
+        
+    
+    
+            marker_b3c63b5ad6d98d7abfbfe105ec5f7e20.bindTooltip(
+                `<div>
+                     Equipe 08
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b3c63b5ad6d98d7abfbfe105ec5f7e20.setIcon(icon_087803a2c4f746a685eec00d9e7e9bfc);
+            
+    
+            var marker_4a638db244928f17bf821e8b058dde87 = L.marker(
+                [-22.9075512, -47.2165976],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_2d3e9dd834139cfcfad75535f3fb2227 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1a6c164f7bce7949009b8fe0f5298174 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_dcbe9690cdd9aece97d89150ccd657ee = $(`<div id="html_dcbe9690cdd9aece97d89150ccd657ee" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Filipe Cavalcanti<br>                 <b>Coordenadas:</b> -22.90755, -47.21660                 </div>`)[0];
+                popup_1a6c164f7bce7949009b8fe0f5298174.setContent(html_dcbe9690cdd9aece97d89150ccd657ee);
+            
+        
+
+        marker_4a638db244928f17bf821e8b058dde87.bindPopup(popup_1a6c164f7bce7949009b8fe0f5298174)
+        ;
+
+        
+    
+    
+            marker_4a638db244928f17bf821e8b058dde87.bindTooltip(
+                `<div>
+                     Filipe Cavalcanti
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4a638db244928f17bf821e8b058dde87.setIcon(icon_2d3e9dd834139cfcfad75535f3fb2227);
+            
+    
+            var marker_d29c0fcd06e4dcaf17f84c744af1d185 = L.marker(
+                [-22.8830528, -47.1509001],
+                {
+}
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
+        
+    
+            var icon_a4e8301e7eb63e5f995983b368ef7633 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ad051ff2d9b050be2766ff63707903a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cb03cd69a677816c03f4d4326a38e937 = $(`<div id="html_cb03cd69a677816c03f4d4326a38e937" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Cavalete 02 Jo<br>                 <b>Coordenadas:</b> -22.88305, -47.15090                 </div>`)[0];
+                popup_7ad051ff2d9b050be2766ff63707903a.setContent(html_cb03cd69a677816c03f4d4326a38e937);
+            
+        
+
+        marker_d29c0fcd06e4dcaf17f84c744af1d185.bindPopup(popup_7ad051ff2d9b050be2766ff63707903a)
+        ;
+
+        
+    
+    
+            marker_d29c0fcd06e4dcaf17f84c744af1d185.bindTooltip(
                 `<div>
                      Cavalete 02 Jo
                  </div>`,
@@ -1918,17 +1918,17 @@
             );
         
     
-                marker_7c0a448cb985e16b1a4f3884574ea0c5.setIcon(icon_43fd218a0c15d3783ba1ed4e9ea3040c);
+                marker_d29c0fcd06e4dcaf17f84c744af1d185.setIcon(icon_a4e8301e7eb63e5f995983b368ef7633);
             
     
-            var marker_9dc474e6b91fd1fd147dd104c5cd28e6 = L.marker(
+            var marker_7e46d3c70f82a7168c1b6f92b3f8de09 = L.marker(
                 [-22.9075408, -47.2165881],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_c4fb8d45ecdc966c8e1f8faf94e21baf = L.AwesomeMarkers.icon(
+            var icon_ead4167dabf925aa3d1aac1fa776cc25 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -1939,24 +1939,24 @@
             );
         
     
-        var popup_03785fd8a9796f488083060331949ebf = L.popup({
+        var popup_ef7be918f309ba290aba1a0a92dd4c78 = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_f9a9ec08895c98c151f6905cececc80d = $(`<div id="html_f9a9ec08895c98c151f6905cececc80d" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Bruno<br>                 <b>Coordenadas:</b> -22.90754, -47.21659                 </div>`)[0];
-                popup_03785fd8a9796f488083060331949ebf.setContent(html_f9a9ec08895c98c151f6905cececc80d);
+                var html_a5c0a8261420470e212b2d4c95f6463a = $(`<div id="html_a5c0a8261420470e212b2d4c95f6463a" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Bruno<br>                 <b>Coordenadas:</b> -22.90754, -47.21659                 </div>`)[0];
+                popup_ef7be918f309ba290aba1a0a92dd4c78.setContent(html_a5c0a8261420470e212b2d4c95f6463a);
             
         
 
-        marker_9dc474e6b91fd1fd147dd104c5cd28e6.bindPopup(popup_03785fd8a9796f488083060331949ebf)
+        marker_7e46d3c70f82a7168c1b6f92b3f8de09.bindPopup(popup_ef7be918f309ba290aba1a0a92dd4c78)
         ;
 
         
     
     
-            marker_9dc474e6b91fd1fd147dd104c5cd28e6.bindTooltip(
+            marker_7e46d3c70f82a7168c1b6f92b3f8de09.bindTooltip(
                 `<div>
                      Equipe 07
                  </div>`,
@@ -1966,17 +1966,17 @@
             );
         
     
-                marker_9dc474e6b91fd1fd147dd104c5cd28e6.setIcon(icon_c4fb8d45ecdc966c8e1f8faf94e21baf);
+                marker_7e46d3c70f82a7168c1b6f92b3f8de09.setIcon(icon_ead4167dabf925aa3d1aac1fa776cc25);
             
     
-            var marker_b69b7f60a229bca3738262242092633b = L.marker(
+            var marker_7cc6d2f9835dff2e8da203b08072d8c7 = L.marker(
                 [-22.5696067, -48.137359],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_420843cd875a9567a9f8ea11226863dd = L.AwesomeMarkers.icon(
+            var icon_7e51872b0a1c8c2d43daf4364c59bf8e = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -1987,24 +1987,24 @@
             );
         
     
-        var popup_b686faef7ba271fa20e850cdc6ff35d5 = L.popup({
+        var popup_fc9ec927dc8a86e47a25e58e634dbb09 = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_208fcb6b53d637da61b955fa672775b8 = $(`<div id="html_208fcb6b53d637da61b955fa672775b8" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Cleiton Tst<br>                 <b>Coordenadas:</b> -22.56961, -48.13736                 </div>`)[0];
-                popup_b686faef7ba271fa20e850cdc6ff35d5.setContent(html_208fcb6b53d637da61b955fa672775b8);
+                var html_2b1fa95e713336c02656277a71b86ede = $(`<div id="html_2b1fa95e713336c02656277a71b86ede" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Cleiton Tst<br>                 <b>Coordenadas:</b> -22.56961, -48.13736                 </div>`)[0];
+                popup_fc9ec927dc8a86e47a25e58e634dbb09.setContent(html_2b1fa95e713336c02656277a71b86ede);
             
         
 
-        marker_b69b7f60a229bca3738262242092633b.bindPopup(popup_b686faef7ba271fa20e850cdc6ff35d5)
+        marker_7cc6d2f9835dff2e8da203b08072d8c7.bindPopup(popup_fc9ec927dc8a86e47a25e58e634dbb09)
         ;
 
         
     
     
-            marker_b69b7f60a229bca3738262242092633b.bindTooltip(
+            marker_7cc6d2f9835dff2e8da203b08072d8c7.bindTooltip(
                 `<div>
                      Cleiton Tst
                  </div>`,
@@ -2014,17 +2014,17 @@
             );
         
     
-                marker_b69b7f60a229bca3738262242092633b.setIcon(icon_420843cd875a9567a9f8ea11226863dd);
+                marker_7cc6d2f9835dff2e8da203b08072d8c7.setIcon(icon_7e51872b0a1c8c2d43daf4364c59bf8e);
             
     
-            var marker_1c112de6baec83f7d4bfe02848ce4e64 = L.marker(
+            var marker_a5cbc78905730c02b9b1854d38a4ed82 = L.marker(
                 [-22.9075349, -47.2167026],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_ce85cbb6625f78fb44bf3656fb12d4d9 = L.AwesomeMarkers.icon(
+            var icon_2c516cf66de713655c51a0a63fa91998 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -2035,24 +2035,24 @@
             );
         
     
-        var popup_31df4fbb7a97d9ed29bd31fc168ded76 = L.popup({
+        var popup_df9c29f24c9b5cc65a1e4fe56bcc4eac = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_e829e18aee10cbe717882332d0df067b = $(`<div id="html_e829e18aee10cbe717882332d0df067b" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Asfalto Mario<br>                 <b>Coordenadas:</b> -22.90753, -47.21670                 </div>`)[0];
-                popup_31df4fbb7a97d9ed29bd31fc168ded76.setContent(html_e829e18aee10cbe717882332d0df067b);
+                var html_aeffb154d3be0cde6adfca0ed5fc8323 = $(`<div id="html_aeffb154d3be0cde6adfca0ed5fc8323" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Asfalto Mario<br>                 <b>Coordenadas:</b> -22.90753, -47.21670                 </div>`)[0];
+                popup_df9c29f24c9b5cc65a1e4fe56bcc4eac.setContent(html_aeffb154d3be0cde6adfca0ed5fc8323);
             
         
 
-        marker_1c112de6baec83f7d4bfe02848ce4e64.bindPopup(popup_31df4fbb7a97d9ed29bd31fc168ded76)
+        marker_a5cbc78905730c02b9b1854d38a4ed82.bindPopup(popup_df9c29f24c9b5cc65a1e4fe56bcc4eac)
         ;
 
         
     
     
-            marker_1c112de6baec83f7d4bfe02848ce4e64.bindTooltip(
+            marker_a5cbc78905730c02b9b1854d38a4ed82.bindTooltip(
                 `<div>
                      Asfalto Mario
                  </div>`,
@@ -2062,17 +2062,17 @@
             );
         
     
-                marker_1c112de6baec83f7d4bfe02848ce4e64.setIcon(icon_ce85cbb6625f78fb44bf3656fb12d4d9);
+                marker_a5cbc78905730c02b9b1854d38a4ed82.setIcon(icon_2c516cf66de713655c51a0a63fa91998);
             
     
-            var marker_2a8b1cdc7180af34ac3d49abe791bcb4 = L.marker(
+            var marker_3a485e6bb2e44f6f9d88bf6e687b685c = L.marker(
                 [-23.3211729, -46.7190957],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_b947362da05968c8c785c13d5caeb570 = L.AwesomeMarkers.icon(
+            var icon_d5362b6ba587cbd4bf0776d534dee50b = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -2083,24 +2083,24 @@
             );
         
     
-        var popup_907a2a9bdca1c6873d2dd1bd91d1d9d7 = L.popup({
+        var popup_26a6f91765655224ef9aae6da2e933a0 = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_1e2399e3138999c8ff4dfe44acd6df28 = $(`<div id="html_1e2399e3138999c8ff4dfe44acd6df28" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> José Lopes 2<br>                 <b>Coordenadas:</b> -23.32117, -46.71910                 </div>`)[0];
-                popup_907a2a9bdca1c6873d2dd1bd91d1d9d7.setContent(html_1e2399e3138999c8ff4dfe44acd6df28);
+                var html_a5df7619cebd218c9bff201e1795984e = $(`<div id="html_a5df7619cebd218c9bff201e1795984e" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> José Lopes 2<br>                 <b>Coordenadas:</b> -23.32117, -46.71910                 </div>`)[0];
+                popup_26a6f91765655224ef9aae6da2e933a0.setContent(html_a5df7619cebd218c9bff201e1795984e);
             
         
 
-        marker_2a8b1cdc7180af34ac3d49abe791bcb4.bindPopup(popup_907a2a9bdca1c6873d2dd1bd91d1d9d7)
+        marker_3a485e6bb2e44f6f9d88bf6e687b685c.bindPopup(popup_26a6f91765655224ef9aae6da2e933a0)
         ;
 
         
     
     
-            marker_2a8b1cdc7180af34ac3d49abe791bcb4.bindTooltip(
+            marker_3a485e6bb2e44f6f9d88bf6e687b685c.bindTooltip(
                 `<div>
                      José Lopes 2
                  </div>`,
@@ -2110,17 +2110,17 @@
             );
         
     
-                marker_2a8b1cdc7180af34ac3d49abe791bcb4.setIcon(icon_b947362da05968c8c785c13d5caeb570);
+                marker_3a485e6bb2e44f6f9d88bf6e687b685c.setIcon(icon_d5362b6ba587cbd4bf0776d534dee50b);
             
     
-            var marker_31a024b7f4f3d93093fdde76537500c4 = L.marker(
+            var marker_68f2979ceeac60ccbd58d8d3990a8986 = L.marker(
                 [-22.8823195, -47.2149031],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_3897b367d62d446c6ce6539498491a19 = L.AwesomeMarkers.icon(
+            var icon_20a3ea4bee22b9dadda0669e63725f9d = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -2131,24 +2131,24 @@
             );
         
     
-        var popup_489baa77a14094f42f8fb09639b94eb1 = L.popup({
+        var popup_62876e5f4b85757d62c313334a69cdc1 = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_26da9d2784fa48647c22b3e1cadfddf0 = $(`<div id="html_26da9d2784fa48647c22b3e1cadfddf0" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Diogo<br>                 <b>Coordenadas:</b> -22.88232, -47.21490                 </div>`)[0];
-                popup_489baa77a14094f42f8fb09639b94eb1.setContent(html_26da9d2784fa48647c22b3e1cadfddf0);
+                var html_bdf477c2cee2fbfa7362267a2f998262 = $(`<div id="html_bdf477c2cee2fbfa7362267a2f998262" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Diogo<br>                 <b>Coordenadas:</b> -22.88232, -47.21490                 </div>`)[0];
+                popup_62876e5f4b85757d62c313334a69cdc1.setContent(html_bdf477c2cee2fbfa7362267a2f998262);
             
         
 
-        marker_31a024b7f4f3d93093fdde76537500c4.bindPopup(popup_489baa77a14094f42f8fb09639b94eb1)
+        marker_68f2979ceeac60ccbd58d8d3990a8986.bindPopup(popup_62876e5f4b85757d62c313334a69cdc1)
         ;
 
         
     
     
-            marker_31a024b7f4f3d93093fdde76537500c4.bindTooltip(
+            marker_68f2979ceeac60ccbd58d8d3990a8986.bindTooltip(
                 `<div>
                      Equipe 02
                  </div>`,
@@ -2158,17 +2158,17 @@
             );
         
     
-                marker_31a024b7f4f3d93093fdde76537500c4.setIcon(icon_3897b367d62d446c6ce6539498491a19);
+                marker_68f2979ceeac60ccbd58d8d3990a8986.setIcon(icon_20a3ea4bee22b9dadda0669e63725f9d);
             
     
-            var marker_a60a44375f02f154c37a183f79761544 = L.marker(
+            var marker_fc34c08534ec0b8fbe4b2886b1e0a285 = L.marker(
                 [-22.727494, -47.1763042],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_cbf8a2511c0457e8eeaa92752c93bc85 = L.AwesomeMarkers.icon(
+            var icon_cdb855d837000ffccecb6873e565dbc3 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -2179,24 +2179,24 @@
             );
         
     
-        var popup_6d50efa695fafdb1313ee44dd28900fb = L.popup({
+        var popup_bf01189e0bd40e15d0a73721a2f78605 = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_f5d756f5cda869399a238b3b1669ac50 = $(`<div id="html_f5d756f5cda869399a238b3b1669ac50" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Adriano<br>                 <b>Coordenadas:</b> -22.72749, -47.17630                 </div>`)[0];
-                popup_6d50efa695fafdb1313ee44dd28900fb.setContent(html_f5d756f5cda869399a238b3b1669ac50);
+                var html_a020b7c69e816160ba5559fb52cf3c23 = $(`<div id="html_a020b7c69e816160ba5559fb52cf3c23" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Adriano<br>                 <b>Coordenadas:</b> -22.72749, -47.17630                 </div>`)[0];
+                popup_bf01189e0bd40e15d0a73721a2f78605.setContent(html_a020b7c69e816160ba5559fb52cf3c23);
             
         
 
-        marker_a60a44375f02f154c37a183f79761544.bindPopup(popup_6d50efa695fafdb1313ee44dd28900fb)
+        marker_fc34c08534ec0b8fbe4b2886b1e0a285.bindPopup(popup_bf01189e0bd40e15d0a73721a2f78605)
         ;
 
         
     
     
-            marker_a60a44375f02f154c37a183f79761544.bindTooltip(
+            marker_fc34c08534ec0b8fbe4b2886b1e0a285.bindTooltip(
                 `<div>
                      Equipe 12
                  </div>`,
@@ -2206,17 +2206,17 @@
             );
         
     
-                marker_a60a44375f02f154c37a183f79761544.setIcon(icon_cbf8a2511c0457e8eeaa92752c93bc85);
+                marker_fc34c08534ec0b8fbe4b2886b1e0a285.setIcon(icon_cdb855d837000ffccecb6873e565dbc3);
             
     
-            var marker_4b64a38285fe56d3145afbb683f2eaa9 = L.marker(
+            var marker_4ec1f9be6def1c417c73001feecf76cb = L.marker(
                 [-22.8768653, -47.2244612],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_b9dbba986081e4b17f5292fe8cb93b48 = L.AwesomeMarkers.icon(
+            var icon_be2bcf9e6ff9ddc9467ee489d0445af5 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -2227,24 +2227,24 @@
             );
         
     
-        var popup_cf8f44809fca79feb619f9181b0daab9 = L.popup({
+        var popup_9b064567859da717d57bb2fd0cc1d917 = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_87489382c6371732e86f1fcb4836ea80 = $(`<div id="html_87489382c6371732e86f1fcb4836ea80" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Diniz Nathalia<br>                 <b>Coordenadas:</b> -22.87687, -47.22446                 </div>`)[0];
-                popup_cf8f44809fca79feb619f9181b0daab9.setContent(html_87489382c6371732e86f1fcb4836ea80);
+                var html_e1d65f7af598bc6c93ee4f446b7abca8 = $(`<div id="html_e1d65f7af598bc6c93ee4f446b7abca8" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Diniz Nathalia<br>                 <b>Coordenadas:</b> -22.87687, -47.22446                 </div>`)[0];
+                popup_9b064567859da717d57bb2fd0cc1d917.setContent(html_e1d65f7af598bc6c93ee4f446b7abca8);
             
         
 
-        marker_4b64a38285fe56d3145afbb683f2eaa9.bindPopup(popup_cf8f44809fca79feb619f9181b0daab9)
+        marker_4ec1f9be6def1c417c73001feecf76cb.bindPopup(popup_9b064567859da717d57bb2fd0cc1d917)
         ;
 
         
     
     
-            marker_4b64a38285fe56d3145afbb683f2eaa9.bindTooltip(
+            marker_4ec1f9be6def1c417c73001feecf76cb.bindTooltip(
                 `<div>
                      Diniz Nathalia
                  </div>`,
@@ -2254,17 +2254,17 @@
             );
         
     
-                marker_4b64a38285fe56d3145afbb683f2eaa9.setIcon(icon_b9dbba986081e4b17f5292fe8cb93b48);
+                marker_4ec1f9be6def1c417c73001feecf76cb.setIcon(icon_be2bcf9e6ff9ddc9467ee489d0445af5);
             
     
-            var marker_5549775c4f9e3f247a3b54f67999e408 = L.marker(
+            var marker_b05480c9ec7c4e6a397a085d6f0d2047 = L.marker(
                 [-22.9075563, -47.2166097],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_74d98f7f1227815596d377134e9a3db4 = L.AwesomeMarkers.icon(
+            var icon_e4c25da2e21bcb71c739cc309b722d20 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -2275,24 +2275,24 @@
             );
         
     
-        var popup_537e76c0e15a3d4b7145e70260a0f8c8 = L.popup({
+        var popup_dcdc914e59921d70add3da046b4664b1 = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_4788df2986fe10225c4d934bda8c8693 = $(`<div id="html_4788df2986fe10225c4d934bda8c8693" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Leonardo Compras<br>                 <b>Coordenadas:</b> -22.90756, -47.21661                 </div>`)[0];
-                popup_537e76c0e15a3d4b7145e70260a0f8c8.setContent(html_4788df2986fe10225c4d934bda8c8693);
+                var html_4c26cad171fc2d6c2d083e594c578495 = $(`<div id="html_4c26cad171fc2d6c2d083e594c578495" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Leonardo Compras<br>                 <b>Coordenadas:</b> -22.90756, -47.21661                 </div>`)[0];
+                popup_dcdc914e59921d70add3da046b4664b1.setContent(html_4c26cad171fc2d6c2d083e594c578495);
             
         
 
-        marker_5549775c4f9e3f247a3b54f67999e408.bindPopup(popup_537e76c0e15a3d4b7145e70260a0f8c8)
+        marker_b05480c9ec7c4e6a397a085d6f0d2047.bindPopup(popup_dcdc914e59921d70add3da046b4664b1)
         ;
 
         
     
     
-            marker_5549775c4f9e3f247a3b54f67999e408.bindTooltip(
+            marker_b05480c9ec7c4e6a397a085d6f0d2047.bindTooltip(
                 `<div>
                      Leonardo Compras
                  </div>`,
@@ -2302,17 +2302,17 @@
             );
         
     
-                marker_5549775c4f9e3f247a3b54f67999e408.setIcon(icon_74d98f7f1227815596d377134e9a3db4);
+                marker_b05480c9ec7c4e6a397a085d6f0d2047.setIcon(icon_e4c25da2e21bcb71c739cc309b722d20);
             
     
-            var marker_5c2fbada133f5a8d004352faa78bba31 = L.marker(
+            var marker_07cc4947e72bfd7838446e6908712917 = L.marker(
                 [-22.7477658, -47.166313],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_a746538794ffc201b20b0664e1e91e49 = L.AwesomeMarkers.icon(
+            var icon_368d8ece03208b4132fa750464aa87c9 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -2323,24 +2323,24 @@
             );
         
     
-        var popup_931cbcbb53daf73d7c2dec760ab807af = L.popup({
+        var popup_cc7523a77da0a67c240622f43c68010d = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_b5ec60d92a5a25a4b828efa5bf8838f0 = $(`<div id="html_b5ec60d92a5a25a4b828efa5bf8838f0" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Supervisor Jailson<br>                 <b>Coordenadas:</b> -22.74777, -47.16631                 </div>`)[0];
-                popup_931cbcbb53daf73d7c2dec760ab807af.setContent(html_b5ec60d92a5a25a4b828efa5bf8838f0);
+                var html_ff93f359be214fcc674f4063d25b33f2 = $(`<div id="html_ff93f359be214fcc674f4063d25b33f2" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> Supervisor Jailson<br>                 <b>Coordenadas:</b> -22.74777, -47.16631                 </div>`)[0];
+                popup_cc7523a77da0a67c240622f43c68010d.setContent(html_ff93f359be214fcc674f4063d25b33f2);
             
         
 
-        marker_5c2fbada133f5a8d004352faa78bba31.bindPopup(popup_931cbcbb53daf73d7c2dec760ab807af)
+        marker_07cc4947e72bfd7838446e6908712917.bindPopup(popup_cc7523a77da0a67c240622f43c68010d)
         ;
 
         
     
     
-            marker_5c2fbada133f5a8d004352faa78bba31.bindTooltip(
+            marker_07cc4947e72bfd7838446e6908712917.bindTooltip(
                 `<div>
                      jailson supervisor
                  </div>`,
@@ -2350,17 +2350,17 @@
             );
         
     
-                marker_5c2fbada133f5a8d004352faa78bba31.setIcon(icon_a746538794ffc201b20b0664e1e91e49);
+                marker_07cc4947e72bfd7838446e6908712917.setIcon(icon_368d8ece03208b4132fa750464aa87c9);
             
     
-            var marker_112ac32e28d1c1f39f209d7e7e625590 = L.marker(
+            var marker_66216e74fca8152ef87153ec8778d366 = L.marker(
                 [-22.8750591, -47.1717324],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_411223562b53bf87fd815d74eb95c984 = L.AwesomeMarkers.icon(
+            var icon_24f3bf2eec0b696d0eb0b55ea9441104 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -2371,24 +2371,24 @@
             );
         
     
-        var popup_54fa330223151a2a02577038dc4a546f = L.popup({
+        var popup_7599367a7c096b261f7c90826121fb26 = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_dd18fb8fcf694408e32a5ce8c4fa7952 = $(`<div id="html_dd18fb8fcf694408e32a5ce8c4fa7952" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> José Aparecido<br>                 <b>Coordenadas:</b> -22.87506, -47.17173                 </div>`)[0];
-                popup_54fa330223151a2a02577038dc4a546f.setContent(html_dd18fb8fcf694408e32a5ce8c4fa7952);
+                var html_5b11a223145f53f8bae7414f2081f8f5 = $(`<div id="html_5b11a223145f53f8bae7414f2081f8f5" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> José Aparecido<br>                 <b>Coordenadas:</b> -22.87506, -47.17173                 </div>`)[0];
+                popup_7599367a7c096b261f7c90826121fb26.setContent(html_5b11a223145f53f8bae7414f2081f8f5);
             
         
 
-        marker_112ac32e28d1c1f39f209d7e7e625590.bindPopup(popup_54fa330223151a2a02577038dc4a546f)
+        marker_66216e74fca8152ef87153ec8778d366.bindPopup(popup_7599367a7c096b261f7c90826121fb26)
         ;
 
         
     
     
-            marker_112ac32e28d1c1f39f209d7e7e625590.bindTooltip(
+            marker_66216e74fca8152ef87153ec8778d366.bindTooltip(
                 `<div>
                      José Aparecido
                  </div>`,
@@ -2398,17 +2398,17 @@
             );
         
     
-                marker_112ac32e28d1c1f39f209d7e7e625590.setIcon(icon_411223562b53bf87fd815d74eb95c984);
+                marker_66216e74fca8152ef87153ec8778d366.setIcon(icon_24f3bf2eec0b696d0eb0b55ea9441104);
             
     
-            var marker_6ef49d46b667627072f13a1433c14201 = L.marker(
+            var marker_024a0800e58e56b349cffba05926eaa6 = L.marker(
                 [-22.8926533, -47.241372],
                 {
 }
-            ).addTo(map_679c675633a5d668028c6a32a0590d0a);
+            ).addTo(map_53b168c536df41f35ff50c632dd2e00a);
         
     
-            var icon_76cca25a71de3c61972795e4cf1d139c = L.AwesomeMarkers.icon(
+            var icon_61b5b909e491f5c7cf013c2f578c3616 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "darkgreen",
   "iconColor": "white",
@@ -2419,24 +2419,24 @@
             );
         
     
-        var popup_d6b059c1f353bd0365b6296334d3b404 = L.popup({
+        var popup_bb4f4768afa1848d7470447c3a31c285 = L.popup({
   "maxWidth": 250,
 });
 
         
             
-                var html_94150bc846d98acff35a1ae0c87e4aa9 = $(`<div id="html_94150bc846d98acff35a1ae0c87e4aa9" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> cavalete 01 jp<br>                 <b>Coordenadas:</b> -22.89265, -47.24137                 </div>`)[0];
-                popup_d6b059c1f353bd0365b6296334d3b404.setContent(html_94150bc846d98acff35a1ae0c87e4aa9);
+                var html_30994aed782904d07d2a619892a46752 = $(`<div id="html_30994aed782904d07d2a619892a46752" style="width: 100.0%; height: 100.0%;">                  <b>Equipe:</b> cavalete 01 jp<br>                 <b>Coordenadas:</b> -22.89265, -47.24137                 </div>`)[0];
+                popup_bb4f4768afa1848d7470447c3a31c285.setContent(html_30994aed782904d07d2a619892a46752);
             
         
 
-        marker_6ef49d46b667627072f13a1433c14201.bindPopup(popup_d6b059c1f353bd0365b6296334d3b404)
+        marker_024a0800e58e56b349cffba05926eaa6.bindPopup(popup_bb4f4768afa1848d7470447c3a31c285)
         ;
 
         
     
     
-            marker_6ef49d46b667627072f13a1433c14201.bindTooltip(
+            marker_024a0800e58e56b349cffba05926eaa6.bindTooltip(
                 `<div>
                      cavalete 01 jp
                  </div>`,
@@ -2446,7 +2446,7 @@
             );
         
     
-                marker_6ef49d46b667627072f13a1433c14201.setIcon(icon_76cca25a71de3c61972795e4cf1d139c);
+                marker_024a0800e58e56b349cffba05926eaa6.setIcon(icon_61b5b909e491f5c7cf013c2f578c3616);
             
 </script>
 </html>
